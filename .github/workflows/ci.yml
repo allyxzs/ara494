@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara494
+          ./bin/ara494 --version
+          node --test tests/*.test.ts
+      - name: Demonstração e leitura do exemplo (offline)
+        run: |
+          ./bin/ara494 demo
+          ./bin/ara494 ler exemplo/jornal-da-praca.xml
+          ./bin/ara494 analise exemplo/circuito-aberto.atom
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara494 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
