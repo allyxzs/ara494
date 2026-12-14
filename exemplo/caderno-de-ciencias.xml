@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Caderno de Ciências</title>
+    <link>https://caderno-de-ciencias.exemplo/</link>
+    <description>Ciência feita perto de casa.</description>
+    <item>
+      <title>Telescópio do observatório registra chuva de meteoros</title>
+      <link>https://caderno-de-ciencias.exemplo/chuva-de-meteoros</link>
+      <guid>ciencias-2026-12-13-meteoros</guid>
+      <pubDate>Sun, 13 Dec 2026 23:10:00 -0300</pubDate>
+      <category>Ciência</category>
+      <category>Astronomia</category>
+      <description>Foram 61 meteoros contados em duas horas de céu limpo.</description>
+    </item>
+    <item>
+      <title>Horta escolar mede chuva com garrafa PET</title>
+      <link>https://caderno-de-ciencias.exemplo/horta-pluviometro</link>
+      <guid>ciencias-2026-12-12-horta</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0300</pubDate>
+      <category>Ciência</category>
+      <category>Educação</category>
+      <description>Os alunos anotam a lâmina de água toda manhã e comparam com a estação oficial.</description>
+    </item>
+    <item>
+      <title>Mapa de nascentes do município ganha versão impressa</title>
+      <link>https://caderno-de-ciencias.exemplo/mapa-de-nascentes</link>
+      <guid>ciencias-2026-12-10-nascentes</guid>
+      <pubDate>Thu, 10 Dec 2026 10:30:00 -0300</pubDate>
+      <category>Ciência</category>
+      <category>Meio ambiente</category>
+      <description>O mapa marca 27 nascentes e fica exposto na biblioteca e na feira.</description>
+    </item>
+  </channel>
+</rss>

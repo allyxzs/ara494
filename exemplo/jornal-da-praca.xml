@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Jornal da Praça</title>
+    <link>https://jornal-da-praca.exemplo/</link>
+    <description>Notícias do bairro, impressas toda manhã.</description>
+    <item>
+      <title>Feira livre volta à praça central no sábado</title>
+      <link>https://jornal-da-praca.exemplo/feira-livre?utm_source=newsletter&amp;utm_medium=email</link>
+      <guid>praca-2026-12-14-feira</guid>
+      <pubDate>Mon, 14 Dec 2026 07:30:00 -0300</pubDate>
+      <author>redacao@jornal-da-praca.exemplo (Marina Duarte)</author>
+      <category>Cidade</category>
+      <category>Cultura</category>
+      <description><![CDATA[<p>Depois de dois meses de obra, as <b>barracas</b> voltam ao calçadão com 38 feirantes confirmados.</p>]]></description>
+    </item>
+    <item>
+      <title>Biblioteca do bairro abre sala de leitura até às 21h</title>
+      <link>https://jornal-da-praca.exemplo/biblioteca-sala-leitura</link>
+      <guid>praca-2026-12-13-biblioteca</guid>
+      <pubDate>Sun, 13 Dec 2026 18:05:00 -0300</pubDate>
+      <author>redacao@jornal-da-praca.exemplo (Marina Duarte)</author>
+      <category>Cultura</category>
+      <category>Educação</category>
+      <description>A sala nova tem 24 lugares, luz de leitura em cada mesa e empréstimo de sombrinhas na portaria.</description>
+    </item>
+    <item>
+      <title>Ônibus da linha circular ganha horário de domingo</title>
+      <link>https://jornal-da-praca.exemplo/onibus-circular?fbclid=abc123</link>
+      <guid>praca-2026-12-13-onibus</guid>
+      <pubDate>Sun, 13 Dec 2026 09:40:00 -0300</pubDate>
+      <category>Cidade</category>
+      <category>Transporte</category>
+      <description>O circular passa a rodar das 7h às 19h aos domingos, a cada quarenta minutos.</description>
+    </item>
+    <item>
+      <title>Mutirão planta quarenta mudas na margem do rio</title>
+      <link>https://jornal-da-praca.exemplo/mutirao-mudas</link>
+      <guid>praca-2026-12-12-mutirao</guid>
+      <pubDate>Sat, 12 Dec 2026 16:20:00 -0300</pubDate>
+      <category>Cidade</category>
+      <category>Meio ambiente</category>
+      <description>Moradores e alunos da escola municipal plantaram ipês e pitangueiras ao longo da trilha.</description>
+    </item>
+    <item>
+      <title>Feira livre volta à praça central no sábado</title>
+      <link>https://jornal-da-praca.exemplo/feira-livre?utm_source=newsletter&amp;utm_medium=email</link>
+      <guid>praca-2026-12-14-feira</guid>
+      <pubDate>Mon, 14 Dec 2026 07:30:00 -0300</pubDate>
+      <category>Cidade</category>
+      <category>Cultura</category>
+      <description>Item repetido de propósito: a banca mostra uma vez só.</description>
+    </item>
+  </channel>
+</rss>

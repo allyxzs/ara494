@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Circuito Aberto</title>
+  <subtitle>Tecnologia que cabe na sua máquina.</subtitle>
+  <link rel="alternate" href="https://circuito-aberto.exemplo/"/>
+  <link rel="self" href="https://circuito-aberto.exemplo/feed.atom"/>
+  <updated>2026-12-14T09:00:00-03:00</updated>
+  <entry>
+    <title>Teclado mecânico de código aberto chega à segunda edição</title>
+    <link rel="alternate" href="https://circuito-aberto.exemplo/teclado-segunda-edicao"/>
+    <id>urn:circuito:2026-12-14-teclado</id>
+    <published>2026-12-14T09:00:00-03:00</published>
+    <updated>2026-12-14T09:20:00-03:00</updated>
+    <author><name>Tomás Ribeiro</name></author>
+    <category term="Tecnologia"/>
+    <category term="Hardware"/>
+    <summary>O projeto publica esquemas, firmware e a lista de peças para montar em casa.</summary>
+  </entry>
+  <entry>
+    <title>Guia prático: cópias de segurança sem sair de casa</title>
+    <link rel="alternate" href="https://circuito-aberto.exemplo/copias-de-seguranca?utm_campaign=semana"/>
+    <id>urn:circuito:2026-12-12-copias</id>
+    <published>2026-12-12T11:15:00-03:00</published>
+    <author><name>Tomás Ribeiro</name></author>
+    <category term="Tecnologia"/>
+    <category term="Privacidade"/>
+    <summary>Um disco externo, uma rotina semanal e um teste de restauração por mês.</summary>
+  </entry>
+  <entry>
+    <title>Comunidade traduz manual de editor de texto</title>
+    <link rel="alternate" href="https://circuito-aberto.exemplo/manual-traduzido"/>
+    <id>urn:circuito:2026-12-11-manual</id>
+    <published>2026-12-11T14:45:00-03:00</published>
+    <author><name>Lia Fontoura</name></author>
+    <category term="Tecnologia"/>
+    <category term="Cultura"/>
+    <summary>Foram 214 páginas revisadas por voluntários de três países.</summary>
+  </entry>
+</feed>
