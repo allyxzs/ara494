@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="522" viewBox="0 0 820 522">
+  <rect width="820" height="522" fill="#f4ecd9"/>
+  <rect x="18" y="18" width="784" height="486" fill="none" stroke="#22201c" stroke-width="2"/>
+  <rect x="24" y="24" width="772" height="474" fill="none" stroke="#22201c" stroke-width="0.75"/>
+  <text x="410" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="4" fill="#a52a21">ARA 494 · LEITOR RSS</text>
+  <text x="410" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#22201c">MANCHETES POR CATEGORIA</text>
+  <text x="56" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Cidade</text>
+  <rect x="252" y="120" width="430" height="18" fill="#a52a21"/>
+  <text x="694" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">3</text>
+  <line x1="56" y1="146" x2="764" y2="146" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="169" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Ciência</text>
+  <rect x="252" y="154" width="430" height="18" fill="#22201c"/>
+  <text x="694" y="169" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">3</text>
+  <line x1="56" y1="180" x2="764" y2="180" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Cultura</text>
+  <rect x="252" y="188" width="430" height="18" fill="#22201c"/>
+  <text x="694" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">3</text>
+  <line x1="56" y1="214" x2="764" y2="214" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="237" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Tecnologia</text>
+  <rect x="252" y="222" width="430" height="18" fill="#22201c"/>
+  <text x="694" y="237" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">3</text>
+  <line x1="56" y1="248" x2="764" y2="248" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="271" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Educação</text>
+  <rect x="252" y="256" width="287" height="18" fill="#22201c"/>
+  <text x="551" y="271" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">2</text>
+  <line x1="56" y1="282" x2="764" y2="282" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="305" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Meio ambiente</text>
+  <rect x="252" y="290" width="287" height="18" fill="#22201c"/>
+  <text x="551" y="305" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">2</text>
+  <line x1="56" y1="316" x2="764" y2="316" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="339" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Astronomia</text>
+  <rect x="252" y="324" width="143" height="18" fill="#22201c"/>
+  <text x="407" y="339" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">1</text>
+  <line x1="56" y1="350" x2="764" y2="350" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="373" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Hardware</text>
+  <rect x="252" y="358" width="143" height="18" fill="#22201c"/>
+  <text x="407" y="373" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">1</text>
+  <line x1="56" y1="384" x2="764" y2="384" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="407" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Privacidade</text>
+  <rect x="252" y="392" width="143" height="18" fill="#22201c"/>
+  <text x="407" y="407" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">1</text>
+  <line x1="56" y1="418" x2="764" y2="418" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="56" y="441" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#22201c">Transporte</text>
+  <rect x="252" y="426" width="143" height="18" fill="#22201c"/>
+  <text x="407" y="441" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#22201c">1</text>
+  <line x1="56" y1="452" x2="764" y2="452" stroke="#c9bfa8" stroke-width="1"/>
+  <text x="410" y="488" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#5a5344">10 manchetes únicas de 3 feeds · 3 links sem rastreadores · edição de exemplo, 100% offline</text>
+</svg>
